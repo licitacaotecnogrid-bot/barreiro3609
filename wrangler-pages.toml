@@ -1,0 +1,12 @@
+name = "barreiro360"
+pages_build_output_dir = "dist/spa"
+
+[build]
+command = "npm run build:client"
+cwd = "./"
+
+[env.production]
+vars = { ENVIRONMENT = "production" }
+
+[env.preview]
+vars = { ENVIRONMENT = "preview" }
